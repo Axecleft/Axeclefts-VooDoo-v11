@@ -1,4 +1,7 @@
 # Axecleft's VooDoo
+
+> **Maintenance only:** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features. New development happens in the Foundry v14 / D35E 3.2 version.
+
 Your D35E (D&D 3.5) character sheet on your phone, for Foundry VTT. Named after the voodoo doll: from the phone in your hand, you move your character in the game world.
 
 The GM gives each player a **mobile account**. Logging in with it from a phone's browser opens a full-screen window built for touch: the character sheet, chat and combat, with no map unless you turn the **Map** on for that account (to target tokens and place spell areas by touch). A mobile account always has the same characters as the player's main account.
@@ -48,6 +51,8 @@ On a GM's mobile account the window runs creatures and NPCs:
 - **Roll mode** (the gear button, any phone): who sees the phone's rolls, Foundry's own roll mode for that device.
 
 ## Changelog
+### 1.11.4.10
+- **Maintenance only.** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features; new development happens in the Foundry v14 / D35E 3.2 version.
 ### 1.11.4.8
 - Ships Axecleft's Tools 9.75: no more `InteractionLayer` deprecation warning at Foundry startup. Reported by Gilgalad.
 ### 1.11.4.7
